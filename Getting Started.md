@@ -1,3 +1,11 @@
+- [Getting Started](#getting-started)
+  - [1. Install FPM](#1-install-fpm)
+    - [a) Cargo](#a-cargo)
+    - [b) Manual Installation](#b-manual-installation)
+    - [Verify installation](#verify-installation)
+  - [Initial setup](#initial-setup)
+  - [Adding Projects](#adding-projects)
+
 # Getting Started
 
 ## 1. Install FPM
