@@ -2,7 +2,8 @@ Welcome to the fpm wiki!
 
 ## Table Of Contents
 
-- [Getting Started](Getting%20Started.md)
+- [Getting Started]
+- [Getting Started](Getting Started)
 - [Project](Project.md)
 - [Settings](Settings.md)
 - [Add Projects](Add%20Projects.md)
