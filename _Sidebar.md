@@ -1,6 +1,6 @@
   * [Home](./Home)
-  * [Add Projects](./Add Projects)
   * [Getting Started](./Getting Started)
+  * [Add Projects](./Add Projects)
   * [New Projects](./New Projects)
   * [Project](./Project)
   * [Settings](./Settings)

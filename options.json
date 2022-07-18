@@ -7,7 +7,13 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Getting Started.md",
+      "Add Projects.md",
+      "New Projects.md",
+      "Project.md",
+      "Settings.md",
+      "Templates.md"
     ]
   },
   "separator": "_",
