@@ -2,11 +2,11 @@ Welcome to the fpm wiki!
 
 ## Table Of Contents
 
-- [[Getting-Started]]
+- [[Getting Started]]
+- [[Add Projects]]
+- [[New Projects]]
 - [[Project]]
 - [[Settings]]
-- [[Add-Projects]]
-- [[New-Projects]]
 - [[Templates]]
 
 ## TODO
