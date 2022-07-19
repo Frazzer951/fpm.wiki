@@ -1,3 +1,7 @@
+- [Create New Projects](#create-new-projects)
+  - [Command](#command)
+    - [Options](#options)
+
 # Create New Projects
 
 This is one of the main functions of FPM, creating projects.

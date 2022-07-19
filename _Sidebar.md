@@ -3,7 +3,7 @@
   * [Add Projects](./Add-Projects)
   * [New Projects](./New-Projects)
   * [Project](./Project)
-  * [Settings](./Settings)
+  * [Config](./Config)
   * [Templates](./Templates)
 
 
