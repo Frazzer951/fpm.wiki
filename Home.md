@@ -9,7 +9,6 @@ Welcome to the fpm wiki!
 - [[Templates]]
 
 ## TODO
-- Add Project Page
 - New Project Page
 - Settings Page
 - Projects Page
