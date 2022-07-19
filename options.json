@@ -8,9 +8,9 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Getting Started.md",
-      "Add Projects.md",
-      "New Projects.md",
+      "Getting-Started.md",
+      "Add-Projects.md",
+      "New-Projects.md",
       "Project.md",
       "Settings.md",
       "Templates.md"
