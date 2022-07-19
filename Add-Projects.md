@@ -15,7 +15,9 @@ Add existing projects to the FPM Database to better manage them.
 Add a single folder to the project database
 
 ### Command
-`fpm add [OPTIONS] --name <name> --directory <directory>`
+```shell
+fpm add [OPTIONS] --name <name> --directory <directory>
+```
 
 ### Options
 | Options   | Flag           | Required           | Meaning                                                                                                          |
@@ -26,14 +28,18 @@ Add a single folder to the project database
 | Category  | -c --category  | :x:                | The Category of hte project. Commonly used to separate work projects from the rest. i.e. work. third-party, etc. |
 
 ### Example Usage
-`fpm add -n fpm -d /home/frazzer/dev/rust/fpm -t rust`
+```shell
+fpm add -n fpm -d /home/frazzer/dev/rust/fpm -t rust
+```
 
 ## Add Multiple Projects from a Parent Directory
 Bulk add projects from a directory. The folder name will be used as the project name. You will have to answer yes or no (y/n)
 to the prompts to determine if a folder will get added to the database. If a folder is already added, it will get skipped
 
 ### Command
-`fpm add-folder [OPTIONS] <path>`
+```shell
+fpm add-folder [OPTIONS] <path>
+```
 
 ### Options
 | Options  | Flag          | Required | Meaning                                                                                                          |
@@ -42,5 +48,7 @@ to the prompts to determine if a folder will get added to the database. If a fol
 | Category | -c --category | :x:      | The Category of hte project. Commonly used to separate work projects from the rest. i.e. work. third-party, etc. |
 
 ### Example Usage
-Add all the folder under the directory `/home/frazzer/dev/rust` to the database with the type `rust` <br>
-`fpm add-folder -t rust /home/frazzer/dev/rust`
+Add all the folder under the directory `/home/frazzer/dev/rust` to the database with the type `rust`
+```shell
+fpm add-folder -t rust /home/frazzer/dev/rust
+```
